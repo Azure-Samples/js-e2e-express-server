@@ -4,7 +4,7 @@ languages:
 - javascript
 - nodejs
 name: "JavaScript end-to-end Express.js server"
-description: "This project is used instead of the previous express-generator."
+description: "This projectytityuitutuiitu is used instead of the previous express-generator."
 products:
 - azure
 - vs-code
